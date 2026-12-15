@@ -57,6 +57,9 @@ HL1_all <- map(
 
 HL1_all <- unique(HL1_all)
 
+# filter out na chi
+HL1_all <- HL1_all %>% filter(!is.na(anon_chi))
+
 # wrangle -----------------------------------------------------------------
 
 #### label LCA, property type, and reasons
