@@ -79,10 +79,7 @@ indicator_names <- c("alcohol",
   "drug",
   "selfharm")
 
-indicator_columns <- as.vector(outer(indicator_names,
-    unname(episode_lookup),
-    paste,
-    sep = "_"))
+indicator_columns <- paste(indicator_names, episode_lookup, sep = "_")
 
 # Read and aggregate hospital activity ------------------------------------
 
