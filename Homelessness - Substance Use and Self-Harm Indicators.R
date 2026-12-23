@@ -66,6 +66,7 @@ episode_lookup <- c("A & E" = "ae",
 episode_vars <- c("year",
   "anon_chi",
   "smrtype",
+  "cij_marker",
   "alcohol_adm",
   "submis_adm",
   "selfharm_adm")
